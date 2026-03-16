@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio - Microsoft Office & MySQL Expert</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Portfolio</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-image">
+                <div class="profile-img">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">Alex</h1>
+                <h2 class="hero-subtitle">Microsoft Office Specialist + MySQL Expert</h2>
+                <p class="hero-description">Transforming data into actionable insights with Excel, Word, and database expertise</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#portfolio" class="btn btn-secondary">View Work</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p>Hello! I'm Alex, a passionate Microsoft Office and MySQL specialist with years of experience helping businesses leverage their data effectively. I excel at creating automated solutions that save time and improve accuracy.</p>
+                    <p>My expertise lies in developing sophisticated Excel dashboards, optimizing MySQL databases, and creating efficient Word templates that streamline business processes. I'm committed to delivering high-quality solutions that drive business results.</p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label">Name:</span>
+                            <span class="info-value">Alex</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">your.email@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Location:</span>
+                            <span class="info-value">Your City, Country</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>30+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">What I Offer!</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3>Excel Solutions</h3>
+                    <p>Advanced dashboards, automation, data analysis, and custom formulas to streamline your workflow.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>MySQL Development</h3>
+                    <p>Database design, optimization, query writing, and data integration solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <h3>Word Automation</h3>
+                    <p>Custom templates, macros, document management systems, and automated reporting.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Data Analysis</h3>
+                    <p>Comprehensive data analysis, visualization, and business intelligence solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="excel">Excel</button>
+                <button class="filter-btn" data-filter="mysql">MySQL</button>
+                <button class="filter-btn" data-filter="word">Word</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="excel">
+                    <div class="portfolio-image">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Sales Analysis Dashboard</h3>
+                        <p>Interactive Excel dashboard with pivot tables and charts for sales data analysis</p>
+                        <div class="portfolio-tech">
+                            <span>Excel</span>
+                            <span>Pivot Tables</span>
+                            <span>Power Query</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="mysql">
+                    <div class="portfolio-image">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Customer Management Database</h3>
+                        <p>Designed and implemented MySQL database for customer relationship management</p>
+                        <div class="portfolio-tech">
+                            <span>MySQL</span>
+                            <span>Database Design</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="word">
+                    <div class="portfolio-image">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Automated Report Templates</h3>
+                        <p>Created Word templates with macros for automated report generation</p>
+                        <div class="portfolio-tech">
+                            <span>Word</span>
+                            <span>Macros</span>
+                            <span>Templates</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="excel mysql">
+                    <div class="portfolio-image">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Data Integration Solution</h3>
+                        <p>Integrated MySQL data with Excel for comprehensive business intelligence</p>
+                        <div class="portfolio-tech">
+                            <span>Excel</span>
+                            <span>MySQL</span>
+                            <span>Power Query</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-file-excel"></i>
+                        <h3>Microsoft Excel</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>Advanced Formulas & Functions</li>
+                        <li>Pivot Tables & Charts</li>
+                        <li>Power Query & Power Pivot</li>
+                        <li>Macros & VBA Programming</li>
+                        <li>Data Analysis & Visualization</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-database"></i>
+                        <h3>MySQL</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>Database Design & Architecture</li>
+                        <li>Complex Query Writing</li>
+                        <li>Performance Optimization</li>
+                        <li>Stored Procedures & Functions</li>
+                        <li>Data Migration & Integration</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-file-word"></i>
+                        <h3>Microsoft Word</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>Advanced Document Formatting</li>
+                        <li>Template Design</li>
+                        <li>Mail Merge & Automation</li>
+                        <li>Macros & VBA</li>
+                        <li>Document Management</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 - Present</div>
+                        <h3>Data Analyst</h3>
+                        <h4>Tech Solutions Inc.</h4>
+                        <p>Developed Excel dashboards and MySQL databases for business intelligence, reducing reporting time by 75% and improving data accuracy by 40%.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020 - 2022</div>
+                        <h3>Business Analyst</h3>
+                        <h4>Global Enterprises Ltd.</h4>
+                        <p>Created automated reporting systems using Excel and Word templates, managed MySQL databases for customer data, and trained staff on Microsoft Office best practices.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2018 - 2020</div>
+                        <h3>Junior Data Specialist</h3>
+                        <h4>StartUp Innovations</h4>
+                        <p>Assisted in database design and maintenance, created Excel models for financial analysis, and developed Word templates for company documentation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always interested in discussing new opportunities, challenging projects, or how I can help your organization leverage Microsoft Office and MySQL for better business outcomes.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>your.email@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Your City, Country</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Professional Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
